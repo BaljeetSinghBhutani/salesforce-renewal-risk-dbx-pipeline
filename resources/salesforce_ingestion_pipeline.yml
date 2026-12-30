@@ -1,0 +1,46 @@
+resources:
+  pipelines:
+   lfc_salesforce_ingestion:
+     name: lfc_salesforce_ingestion_${bundle.target}
+     serverless: true
+     continuous: false
+     catalog: ${var.catalog}
+     schema: ${var.raw_schema}
+     event_log:
+        catalog: ${var.catalog}
+        schema: ${var.event_schema}
+        name: ${var.salesforce_ingestion_event_log}
+     ingestion_definition:
+        connection_name: ${var.salesforce_connection}
+        objects:
+          - table:
+              source_schema: objects
+              source_table: Account
+              destination_catalog: ${var.catalog}
+              destination_schema: ${var.raw_schema}
+              destination_table: Account
+          - table:
+              source_schema: objects
+              source_table: Contact
+              destination_catalog: ${var.catalog}
+              destination_schema: ${var.raw_schema}
+              destination_table: Contact
+          - table:
+              source_schema: objects
+              source_table: Opportunity
+              destination_catalog: ${var.catalog}
+              destination_schema: ${var.raw_schema}
+              destination_table: Opportunity
+          - table:
+              source_schema: objects
+              source_table: Case
+              destination_catalog: ${var.catalog}
+              destination_schema: ${var.raw_schema}
+              destination_table: Case
+          - table:
+              source_schema: objects
+              source_table: Product_Usage__c
+              destination_catalog: ${var.catalog}
+              destination_schema: ${var.raw_schema}
+              destination_table: Product_Usage__c
+

@@ -1,0 +1,106 @@
+AccountId,Name,StageName,Amount,CloseDate,Type,Probability,Renewal_Opportunity__c,Expansion_Candidate__c,Days_In_Stage__c
+001gK000026ijyhQAA,Acme Analytics Renewal,Qualification,1288000,2026-11-14,Existing Customer - Upgrade,55,true,false,15
+001gK000026ijyhQAA,Acme Analytics Expansion Analytics Add-on,Closed Won,560000,2026-12-04,Existing Customer - Upgrade,35,false,true,28
+001gK000026ijyiQAA,Burlington Analytics Renewal,Negotiation/Review,110400,2026-11-14,Existing Customer - Upgrade,85,true,false,36
+001gK000026ijyiQAA,Burlington Analytics Expansion Analytics Add-on,Negotiation/Review,21600,2026-12-29,Existing Customer - Upgrade,65,false,true,14
+001gK000026ijyjQAA,CloudNova Analytics Renewal,Negotiation/Review,1062000,2026-10-05,Existing Customer - Upgrade,85,true,false,36
+001gK000026ijyjQAA,CloudNova Analytics Expansion Analytics Add-on,Closed Won,252000,2026-11-19,Existing Customer - Upgrade,20,false,true,28
+001gK000026ijykQAA,DeltaPay Analytics Renewal,Needs Analysis,75000,2027-01-11,Existing Customer - Downgrade,55,true,false,36
+001gK000026ijylQAA,Evergreen Analytics Renewal,Proposal/Price Quote,194400,2026-10-05,Existing Customer - Downgrade,65,true,false,3
+001gK000026ijymQAA,FinEdge Analytics Renewal,Qualification,377600,2027-01-11,Existing Customer - Downgrade,55,true,false,3
+001gK000026ijymQAA,FinEdge Analytics Expansion Analytics Add-on,Qualification,128000,2027-01-31,Existing Customer - Upgrade,65,false,true,14
+001gK000026ijynQAA,GlobeWorks Analytics Renewal,Negotiation/Review,550000,2026-09-21,Existing Customer - Replacement,65,true,false,36
+001gK000026ijynQAA,GlobeWorks Analytics Expansion Analytics Add-on,Proposal/Price Quote,220000,2026-11-05,Existing Customer - Upgrade,20,false,true,14
+001gK000026ijyoQAA,HelioSoft Analytics Renewal,Negotiation/Review,129600,2026-11-14,Existing Customer - Replacement,55,true,false,8
+001gK000026ijyoQAA,HelioSoft Analytics Expansion Analytics Add-on,Qualification,21600,2027-02-12,Existing Customer - Upgrade,50,false,true,7
+001gK000026ijypQAA,IronBridge Analytics Renewal,Proposal/Price Quote,129600,2026-10-21,Existing Customer - Downgrade,55,true,false,36
+001gK000026ijypQAA,IronBridge Analytics Expansion Analytics Add-on,Negotiation/Review,33600,2026-11-10,Existing Customer - Upgrade,90,false,true,14
+001gK000026ijyqQAA,Jupiter Analytics Renewal,Negotiation/Review,180000,2026-10-21,Existing Customer - Replacement,65,true,false,24
+001gK000026ijyqQAA,Jupiter Analytics Expansion Analytics Add-on,Proposal/Price Quote,50400,2026-11-10,Existing Customer - Upgrade,65,false,true,28
+001gK000026ijyrQAA,Keystone Analytics Renewal,Qualification,69000,2027-01-11,Existing Customer - Upgrade,35,true,false,36
+001gK000026ijysQAA,Luma Analytics Renewal,Negotiation/Review,129600,2026-10-05,Existing Customer - Downgrade,35,true,false,51
+001gK000026ijysQAA,Luma Analytics Expansion Analytics Add-on,Qualification,21600,2026-10-25,Existing Customer - Upgrade,90,false,true,28
+001gK000026ijytQAA,MetroGrid Analytics Renewal,Needs Analysis,69000,2026-12-07,Existing Customer - Replacement,55,true,false,15
+001gK000026ijytQAA,MetroGrid Analytics Expansion Analytics Add-on,Needs Analysis,21000,2027-03-07,Existing Customer - Upgrade,90,false,true,2
+001gK000026ijyuQAA,Northstar Analytics Renewal,Negotiation/Review,649000,2026-12-07,Existing Customer - Upgrade,85,true,false,3
+001gK000026ijyvQAA,Orchid Analytics Renewal,Needs Analysis,165600,2026-10-21,Existing Customer - Replacement,45,true,false,24
+001gK000026ijywQAA,Prairie Analytics Renewal,Needs Analysis,900000,2026-09-21,Existing Customer - Downgrade,75,true,false,36
+001gK000026ijywQAA,Prairie Analytics Expansion Analytics Add-on,Qualification,162000,2026-11-05,Existing Customer - Upgrade,50,false,true,28
+001gK000026ijyxQAA,Quantum Analytics Renewal,Negotiation/Review,1652000,2026-11-14,Existing Customer - Downgrade,35,true,false,3
+001gK000026ijyxQAA,Quantum Analytics Expansion Analytics Add-on,Qualification,252000,2026-12-29,Existing Customer - Upgrade,90,false,true,14
+001gK000026ijyyQAA,Riverbend Analytics Renewal,Qualification,594000,2026-12-07,Existing Customer - Upgrade,35,true,false,8
+001gK000026ijyyQAA,Riverbend Analytics Expansion Analytics Add-on,Negotiation/Review,154000,2027-01-21,Existing Customer - Upgrade,65,false,true,14
+001gK000026ijyzQAA,Summit Analytics Renewal,Qualification,212400,2026-10-05,Existing Customer - Downgrade,75,true,false,15
+001gK000026ijz0QAA,TerraFleet Analytics Renewal,Needs Analysis,120000,2027-01-11,Existing Customer - Downgrade,45,true,false,15
+001gK000026ijz1QAA,Acme Systems Renewal,Needs Analysis,649000,2027-03-02,Existing Customer - Replacement,85,true,false,36
+001gK000026ijz1QAA,Acme Systems Expansion Analytics Add-on,Qualification,220000,2027-05-31,Existing Customer - Upgrade,65,false,true,14
+001gK000026ijz2QAA,Burlington Systems Renewal,Negotiation/Review,88500,2026-12-07,Existing Customer - Downgrade,55,true,false,3
+001gK000026ijz2QAA,Burlington Systems Expansion Analytics Add-on,Qualification,21000,2027-03-07,Existing Customer - Upgrade,65,false,true,28
+001gK000026ijz3QAA,CloudNova Systems Renewal,Proposal/Price Quote,212400,2026-11-14,Existing Customer - Upgrade,85,true,false,3
+001gK000026ijz4QAA,DeltaPay Systems Renewal,Needs Analysis,180000,2026-10-05,Existing Customer - Upgrade,85,true,false,8
+001gK000026ijz4QAA,DeltaPay Systems Expansion Analytics Add-on,Negotiation/Review,50400,2026-11-19,Existing Customer - Upgrade,50,false,true,2
+001gK000026ijz5QAA,Evergreen Systems Renewal,Proposal/Price Quote,377600,2026-09-21,Existing Customer - Upgrade,55,true,false,24
+001gK000026ijz6QAA,FinEdge Systems Renewal,Negotiation/Review,649000,2026-11-14,Existing Customer - Replacement,45,true,false,36
+001gK000026ijz6QAA,FinEdge Systems Expansion Analytics Add-on,Qualification,99000,2026-12-29,Existing Customer - Upgrade,50,false,true,2
+001gK000026ijz7QAA,GlobeWorks Systems Renewal,Negotiation/Review,550000,2026-10-05,Existing Customer - Replacement,75,true,false,8
+001gK000026ijz8QAA,HelioSoft Systems Renewal,Negotiation/Review,345600,2026-11-14,Existing Customer - Replacement,65,true,false,36
+001gK000026ijz8QAA,HelioSoft Systems Expansion Analytics Add-on,Needs Analysis,57600,2026-12-29,Existing Customer - Upgrade,20,false,true,2
+001gK000026ijz9QAA,IronBridge Systems Renewal,Qualification,81000,2026-12-07,Existing Customer - Downgrade,45,true,false,24
+001gK000026ijzAQAQ,Jupiter Systems Renewal,Proposal/Price Quote,129600,2027-01-11,Existing Customer - Upgrade,65,true,false,15
+001gK000026ijzBQAQ,Keystone Systems Renewal,Proposal/Price Quote,1288000,2026-09-21,Existing Customer - Downgrade,35,true,false,24
+001gK000026ijzBQAQ,Keystone Systems Expansion Analytics Add-on,Needs Analysis,560000,2026-11-05,Existing Customer - Upgrade,20,false,true,28
+001gK000026ijzCQAQ,Luma Systems Renewal,Qualification,1400000,2026-12-07,Existing Customer - Downgrade,55,true,false,8
+001gK000026ijzCQAQ,Luma Systems Expansion Analytics Add-on,Proposal/Price Quote,560000,2027-03-07,Existing Customer - Upgrade,20,false,true,2
+001gK000026ijzDQAQ,MetroGrid Systems Renewal,Qualification,1512000,2027-01-11,Existing Customer - Downgrade,65,true,false,8
+001gK000026ijzDQAQ,MetroGrid Systems Expansion Analytics Add-on,Closed Won,252000,2027-01-31,Existing Customer - Upgrade,35,false,true,7
+001gK000026ijzEQAQ,Northstar Systems Renewal,Qualification,377600,2026-10-05,Existing Customer - Downgrade,45,true,false,8
+001gK000026ijzEQAQ,Northstar Systems Expansion Analytics Add-on,Proposal/Price Quote,89600,2027-01-03,Existing Customer - Upgrade,65,false,true,7
+001gK000026ijzFQAQ,Orchid Systems Renewal,Proposal/Price Quote,320000,2026-10-21,Existing Customer - Replacement,45,true,false,15
+001gK000026ijzFQAQ,Orchid Systems Expansion Analytics Add-on,Negotiation/Review,57600,2026-12-05,Existing Customer - Upgrade,65,false,true,28
+001gK000026ijzGQAQ,Prairie Systems Renewal,Proposal/Price Quote,506000,2027-01-11,Existing Customer - Upgrade,55,true,false,8
+001gK000026ijzGQAQ,Prairie Systems Expansion Analytics Add-on,Negotiation/Review,99000,2027-02-25,Existing Customer - Upgrade,35,false,true,28
+001gK000026ijzHQAQ,Quantum Systems Renewal,Qualification,129600,2026-10-05,Existing Customer - Downgrade,85,true,false,8
+001gK000026ijzHQAQ,Quantum Systems Expansion Analytics Add-on,Needs Analysis,33600,2026-10-25,Existing Customer - Upgrade,90,false,true,28
+001gK000026ijzIQAQ,Riverbend Systems Renewal,Qualification,141600,2026-09-21,Existing Customer - Replacement,75,true,false,15
+001gK000026ijzIQAQ,Riverbend Systems Expansion Analytics Add-on,Needs Analysis,21600,2026-12-20,Existing Customer - Upgrade,20,false,true,7
+001gK000026ijzJQAQ,Summit Systems Renewal,Negotiation/Review,81000,2026-10-21,Existing Customer - Upgrade,45,true,false,15
+001gK000026ijzJQAQ,Summit Systems Expansion Analytics Add-on,Negotiation/Review,30000,2026-12-05,Existing Customer - Upgrade,90,false,true,7
+001gK000026ijzKQAQ,TerraFleet Systems Renewal,Qualification,649000,2027-01-11,Existing Customer - Downgrade,35,true,false,3
+001gK000026ijzKQAQ,TerraFleet Systems Expansion Analytics Add-on,Needs Analysis,99000,2027-01-31,Existing Customer - Upgrade,35,false,true,7
+001gK000026ijzLQAQ,Acme Health Renewal,Negotiation/Review,75000,2026-09-21,Existing Customer - Downgrade,55,true,false,15
+001gK000026ijzLQAQ,Acme Health Expansion Analytics Add-on,Closed Won,30000,2026-11-05,Existing Customer - Upgrade,35,false,true,14
+001gK000026ijzMQAQ,Burlington Health Renewal,Needs Analysis,212400,2026-09-21,Existing Customer - Downgrade,85,true,false,3
+001gK000026ijzNQAQ,CloudNova Health Renewal,Qualification,110400,2026-12-07,Existing Customer - Upgrade,75,true,false,15
+001gK000026ijzOQAQ,DeltaPay Health Renewal,Qualification,110400,2026-10-21,Existing Customer - Upgrade,65,true,false,36
+001gK000026ijzOQAQ,DeltaPay Health Expansion Analytics Add-on,Proposal/Price Quote,21600,2026-12-05,Existing Customer - Upgrade,35,false,true,2
+001gK000026ijzPQAQ,Evergreen Health Renewal,Qualification,180000,2026-12-07,Existing Customer - Upgrade,35,true,false,51
+001gK000026ijzPQAQ,Evergreen Health Expansion Analytics Add-on,Closed Won,50400,2027-01-21,Existing Customer - Upgrade,20,false,true,2
+001gK000026ijzQQAQ,FinEdge Health Renewal,Proposal/Price Quote,594000,2026-09-21,Existing Customer - Replacement,65,true,false,51
+001gK000026ijzQQAQ,FinEdge Health Expansion Analytics Add-on,Negotiation/Review,220000,2026-12-20,Existing Customer - Upgrade,90,false,true,2
+001gK000026kQUTQA2,GlobeWorks Health Renewal,Negotiation/Review,1288000,2026-09-21,Existing Customer - Replacement,55,true,false,51
+001gK000026kQUTQA2,GlobeWorks Health Expansion Analytics Add-on,Qualification,392000,2026-12-20,Existing Customer - Upgrade,90,false,true,14
+001gK000026kQUUQA2,HelioSoft Health Renewal,Negotiation/Review,294400,2026-09-21,Existing Customer - Replacement,45,true,false,51
+001gK000026kQUUQA2,HelioSoft Health Expansion Analytics Add-on,Needs Analysis,128000,2026-12-20,Existing Customer - Upgrade,65,false,true,7
+001gK000026kQUVQA2,IronBridge Health Renewal,Needs Analysis,69000,2026-12-07,Existing Customer - Upgrade,45,true,false,15
+001gK000026kQUVQA2,IronBridge Health Expansion Analytics Add-on,Negotiation/Review,13500,2026-12-27,Existing Customer - Upgrade,35,false,true,2
+001gK000026kQUWQA2,Jupiter Health Renewal,Negotiation/Review,212400,2026-12-07,Existing Customer - Upgrade,55,true,false,15
+001gK000026kQUWQA2,Jupiter Health Expansion Analytics Add-on,Negotiation/Review,32400,2027-03-07,Existing Customer - Upgrade,90,false,true,28
+001gK000026kQUXQA2,Keystone Health Renewal,Proposal/Price Quote,1062000,2026-10-05,Existing Customer - Replacement,85,true,false,8
+001gK000026kQUXQA2,Keystone Health Expansion Analytics Add-on,Needs Analysis,252000,2026-10-25,Existing Customer - Upgrade,35,false,true,7
+001gK000026kQUYQA2,Luma Health Renewal,Negotiation/Review,1512000,2026-10-21,Existing Customer - Downgrade,85,true,false,36
+001gK000026kQUYQA2,Luma Health Expansion Analytics Add-on,Closed Won,252000,2027-01-19,Existing Customer - Upgrade,50,false,true,28
+001gK000026kQUZQA2,MetroGrid Health Renewal,Proposal/Price Quote,345600,2026-10-21,Existing Customer - Upgrade,45,true,false,24
+001gK000026kQUaQAM,Northstar Health Renewal,Proposal/Price Quote,1652000,2027-01-11,Existing Customer - Upgrade,65,true,false,8
+001gK000026kQUaQAM,Northstar Health Expansion Analytics Add-on,Needs Analysis,560000,2027-01-31,Existing Customer - Upgrade,65,false,true,2
+001gK000026kQUbQAM,Orchid Health Renewal,Needs Analysis,141600,2026-11-14,Existing Customer - Upgrade,45,true,false,8
+001gK000026kQUbQAM,Orchid Health Expansion Analytics Add-on,Proposal/Price Quote,33600,2026-12-04,Existing Customer - Upgrade,90,false,true,14
+001gK000026kQUcQAM,Prairie Health Renewal,Qualification,649000,2026-10-21,Existing Customer - Upgrade,45,true,false,3
+001gK000026kQUcQAM,Prairie Health Expansion Analytics Add-on,Negotiation/Review,99000,2027-01-19,Existing Customer - Upgrade,50,false,true,2
+001gK000026kQUdQAM,Quantum Health Renewal,Proposal/Price Quote,88500,2026-12-07,Existing Customer - Upgrade,55,true,false,36
+001gK000026kQUdQAM,Quantum Health Expansion Analytics Add-on,Needs Analysis,13500,2026-12-27,Existing Customer - Upgrade,65,false,true,28
+001gK000026kQUeQAM,Riverbend Health Renewal,Needs Analysis,165600,2026-10-21,Existing Customer - Upgrade,35,true,false,3
+001gK000026kQUeQAM,Riverbend Health Expansion Analytics Add-on,Qualification,32400,2027-01-19,Existing Customer - Upgrade,90,false,true,2
+001gK000026kQUfQAM,Summit Health Renewal,Qualification,345600,2026-09-21,Existing Customer - Replacement,75,true,false,3
+001gK000026kQUfQAM,Summit Health Expansion Analytics Add-on,Negotiation/Review,57600,2026-11-05,Existing Customer - Upgrade,35,false,true,2
+001gK000026kQUgQAM,TerraFleet Health Renewal,Negotiation/Review,649000,2026-11-14,Existing Customer - Replacement,85,true,false,3
+001gK000026kQUgQAM,TerraFleet Health Expansion Analytics Add-on,Negotiation/Review,220000,2027-02-12,Existing Customer - Upgrade,90,false,true,28
